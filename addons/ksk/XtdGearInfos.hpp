@@ -364,6 +364,36 @@ class XtdGearInfos {
             model = "aceax_family_ksk_g41_primary_weapon";
             camo = "TROPIC";
         };
+        class IP_U_B_CombatUniform_light_KSK {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "FLECKEN";
+            camo = "STANDARD";
+        };
+        class IP_U_B_CombatUniform_light_KSK_Arid {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "ARID";
+            camo = "STANDARD";
+        };
+        class IP_U_B_CombatUniform_light_KSK_Arid_shortsleeve {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "ARID";
+            camo = "ROLLED_UP";
+        };
+        class IP_U_B_CombatUniform_light_KSK_shortsleeve {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "FLECKEN";
+            camo = "ROLLED_UP";
+        };
+        class IP_U_B_CombatUniform_light_KSK_Tropic {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "TROPIC";
+            camo = "STANDARD";
+        };
+        class IP_U_B_CombatUniform_light_KSK_Tropic_shortsleeve {
+            model = "aceax_family_ksk_light_combat_fatigues_uniform";
+            type = "TROPIC";
+            camo = "ROLLED_UP";
+        };
         class IP_U_B_G_Story_Protagonist_F {
             model = "aceax_family_ksk_combat_pants_shirt_uniform";
             type = "TYPE_8";

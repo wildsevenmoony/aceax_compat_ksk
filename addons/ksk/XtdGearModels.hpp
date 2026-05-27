@@ -342,6 +342,26 @@ class XtdGearModels {
                 class TROPIC { label = "Tropic"; };
             };
         };
+        class aceax_family_ksk_light_combat_fatigues_uniform {
+            label = "Light Combat Fatigues";
+            author = "Moony";
+            options[] = {"type", "camo"};
+            class type {
+                label = "Type";
+                alwaysSelectable = 1;
+                values[] = {"FLECKEN", "ARID", "TROPIC"};
+                class FLECKEN { label = "Flecken"; };
+                class ARID { label = "Arid"; };
+                class TROPIC { label = "Tropic"; };
+            };
+            class camo {
+                label = "Camo";
+                alwaysSelectable = 1;
+                values[] = {"STANDARD", "ROLLED_UP"};
+                class STANDARD { label = "Standard"; };
+                class ROLLED_UP { label = "Rolled-Up"; };
+            };
+        };
         class aceax_family_ksk_light_combat_helmet_headgear {
             label = "Light Combat Helmet";
             author = "Moony";
