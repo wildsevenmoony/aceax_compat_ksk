@@ -1,0 +1,11 @@
+name = "ACE3 Arsenal Extended - KSK 2035";
+author = "Moony";
+description = "ACE Arsenal Extended compatibility for KSK 2035.";
+logo = "aceax_compat_ksk.paa";
+logoOver = "aceax_compat_ksk.paa";
+picture = "aceax_compat_ksk.paa";
+tooltip = "ACEAX Compat - KSK 2035";
+tooltipOwned = "ACEAX Compat - KSK 2035";
+overview = "Adds ACE Arsenal Extended category filters for KSK 2035 gear.";
+hideName = 0;
+hidePicture = 0;
